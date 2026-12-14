@@ -1,0 +1,41 @@
+p {
+  color: blue;
+}
+
+#title {
+  color: chocolate;
+  font-size: 28px;
+}
+.card {
+  border: 2px solid black;
+  padding: 15px;
+  width: 300px;
+}
+.hero {
+  background-image: url("data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABsSFBcUERsXFhceHBsgKEIrKCUlKFE6PTBCYFVlZF9VXVtqeJmBanGQc1tdhbWGkJ6jq62rZ4C8ybqmx5moq6T/2wBDARweHigjKE4rK06kbl1upKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKT/wAARCABLASwDASIAAhEBAxEB/8QAGQAAAwEBAQAAAAAAAAAAAAAAAAECAwQF/8QAKhAAAgIBAwMEAQQDAAAAAAAAAAECEQMSIUEEMVEiMnGBEwVCYbGRofH/xAAZAQEBAQEBAQAAAAAAAAAAAAAAAQIDBAX/xAAcEQEBAQEAAwEBAAAAAAAAAAAAARECAyExBBL/2gAMAwEAAhEDEQA/AOkB0IyAAABlJkhYGiY7MrHqIrURKkNMBjQrGjUdOYoGCAuOkiGSWyGSwsKGOMNVR3k7bLuuTO5Rd3sOE4ylumv6I8+bci3Nc1R5/wCoqWfqYYFH2O/s7lGEptPsjJYox6ieSM3K9qfBfh1xZ9dOBfjxqF2orYnOlKmvAlIv3IRnHBkgZaNzvlCzN4y6zjGEaN4iUaKSJWoaGIZFMBDAYxABQybCwKAVjAAAAMmhNFCAkBgAhDEwEKxslgPUUpGQ0RqN1IpMyTLTNR35jVMZmmVZpvBIzkypMzkxYYcU5dnG/DJnlhFS/JFQruS7/a6fBnmx5cs/b3/x8GNyuPPq6rBjlDI5ybqXD4OxRjlxNwpyXauTiyRmoq27Oro4STcuye9Et1ru/wBRCkaRfpJ6iUFmcX4tiTSWztFjhJ7U2Jk2FhKbQhiCAYhhQMQwAAAAGIAHY7EAFWAgAkQAEAgAKQigoCKE0a6Q0kXGNDSLcQorfMJICqE0akdoNQ9RDJborcW5mbmRKZk5lbx0p8o7cOmcU+Tz4+1NeDbp8umTj5OVeLfbbND1KlsbYqiN042TCSdUFrj6mKnmk7prkMSahu73FkVZZLlM0xK4/ZWZ9Kgo00g4gsQBTRIZMAAIAAAGAhhQAAADEMAGIYGYWKwAYgALhopGdjUiNSNUOiFIrURcDRNDsLNR0kFCaKEdI6REkZTRszKZW45chjJm+RGLiZrTpi/RFfwtxrz4FH2xX8A/9GHgv104805Rprf+zfE/Tb77OjhxzknSW3c6cNRdu3fjsWc78Y78k4m0+u30NLZcoXTb438nQpLLB43Wh7bbUY4YPGpQlxIt5sPB5efJfTVIekEUjFeixlKJm0dEkZTiHKxkMGIrJgIYAAAAxAADAQwAYhgZAAwoBjBkWIZNlSM2RuLUilIyRSIrTUNMzKRuNRomMhFHSNwpGM2ayMJla1m9xaRloNSlpqKr7Ju2avj4M5pLscnht9nF7/JtivVcdjCPc0ju9zpy8vlmz274aU016n54DK25JtU6Jiqwxa2f/Ql3+jXXxPyevJhotEItHCvpdKM5o0JkHOueaM2azMmVigBDCCx2IAhgIYUwEMBjEAH/2Q==");
+  background-size: cover;
+  background-position: center;
+  height: 150px;
+}
+img {
+  width: 150px;
+  border: 3px solid black;
+  border-radius: 50%;
+}
+p {
+  font-family: Arial, sans-serif;
+  font-size: 18px;
+}
+
+.box {
+    position: relative;
+    width: 260px;
+    height: 130px;
+    border: 2px solid black;
+}
+
+.badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+}
